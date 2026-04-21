@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -c \"import openpyxl; print\\('openpyxl OK:', openpyxl.__version__\\)\")",
+      "Bash(pip install *)",
+      "Bash(python -c \"import openpyxl; print\\('OK:', openpyxl.__version__\\)\")"
+    ]
+  }
+}
